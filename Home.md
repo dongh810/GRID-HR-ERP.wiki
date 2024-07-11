@@ -30,3 +30,8 @@
    - S3
 - **Prometheus :** 2.52.0
 - **Grafana :** 11.0.0
+
+## 시연 영상
+<a href="https://ambiguous-birth-7ff.notion.site/63e0f57a5fd74e678271cd6a9ad2f03d?pvs=4" target="_blank">
+<img src="https://img.shields.io/badge/GRID HR-00BC8E.svg?style=flat-squaree&logo=notion&logoColor=white"/>
+</a>
