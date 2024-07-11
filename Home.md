@@ -11,3 +11,22 @@
 <img alt="HTML5" src ="https://img.shields.io/badge/HTML5-E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white"/> <img alt="CSS3" src ="https://img.shields.io/badge/CSS3-1572B6.svg?&style=for-the-badge&logo=css3&logoColor=white"/> <img alt="JAVASCRIPT" src ="https://img.shields.io/badge/JavaScript-F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=white"/>
 <img alt="DOCKER" src ="https://img.shields.io/badge/Docker-2496ED.svg?&style=for-the-badge&logo=docker&logoColor=white"/> <img alt="JENKINS" src ="https://img.shields.io/badge/Jenkins-D24939.svg?&style=for-the-badge&logo=jenkins&logoColor=white"/> <img alt="AWS" src ="https://img.shields.io/badge/AWS-232F3E.svg?&style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
 <img alt="PROMETHEUS" src ="https://img.shields.io/badge/Prometheus-E6522C.svg?&style=for-the-badge&logo=prometheus&logoColor=white"/> <img alt="GRAFANA" src ="https://img.shields.io/badge/Grafana-F46800.svg?&style=for-the-badge&logo=grafana&logoColor=white"/>
+
+- **Open JDK :** 17.0.3 2022-04-19 LTS
+- **Spring Boot :** 3.2.5
+- **Spring Security :** 6.3
+- **Maria DB :** 10.11.6
+  - Spring Data JPA : 3.3.0
+  - Mybatis : 3.0.3
+- **Redis :** 7.2.5
+- **Vue.js :** 3.4.27
+- **Docker :** 25.0.3
+- **Jenkins :** 2.460
+- **AWS**
+   - EC2
+   - Elastic Beanstalk
+   - RDS
+   - Route 53
+   - S3
+- **Prometheus :** 2.52.0
+- **Grafana :** 11.0.0
